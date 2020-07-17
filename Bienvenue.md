@@ -1,7 +1,7 @@
 # Bienvenue sur le wiki du projet CRM !
 
 
-## Installer
+## Installer...
 | __Via Docker__  | __Via CLI__  |
 |---|---|
 | [Installer avec docker-compose]() | [Installer les dépendences via NPM]()      |
@@ -11,7 +11,7 @@
 
 
 
-## Utilisation
+## Utiliser...
 | __Via Docker__  | __Via CLI__  |
 |---|---|
 | [Lancer les tests]()             | [Construire le code source]()    |
